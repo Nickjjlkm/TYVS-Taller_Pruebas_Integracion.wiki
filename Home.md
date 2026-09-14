@@ -32,7 +32,9 @@ domain → application → infrastructure → delivery (REST), con puertos y ada
 
 ## Resultados
 
-*(pegar aquí las 2 capturas de JaCoCo: target/site/jacoco/index.html y target/site/jacoco-it/index.html)*
+<img width="1226" height="349" alt="Screenshot 2026-09-13 234840" src="https://github.com/user-attachments/assets/7219e71d-8fbf-45dc-8264-3c2c7af85c75" />
+
+<img width="1222" height="413" alt="Screenshot 2026-09-13 234825" src="https://github.com/user-attachments/assets/248f660e-7eed-409b-82cf-de846f6d1327" />
 
 ## Defectos
 Registrados en [defectos.md](https://github.com/Nickjjlkm/TYVS-Taller_Pruebas_Integracion/blob/main/defectos.md). El principal: un JSON sin el campo `name` devuelve 503 en vez de 400, porque `PersonDTO` no valida y el null llega hasta el INSERT.
